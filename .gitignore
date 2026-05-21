@@ -1,0 +1,18 @@
+# Node dependencies
+backend/node_modules/
+node_modules/
+
+# Python virtual environment
+.venv/
+venv/
+ENV/
+
+# Environment variables / secrets
+.env
+.env.local
+
+# Operating System files
+Thumbs.db
+.DS_Store# ML Datasets and Models
+ml-service/*.csv
+ml-service/*.pkl
